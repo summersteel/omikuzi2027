@@ -23,37 +23,61 @@ button {
     margin: 0;
 }
 
-h1 {
-    font-size: 5vw;
+h1:not(.vertical) {
+    font-size: clamp(0vw, 500%, 5vw);
 }
 
-h2 {
-    font-size: 4vw;
+h1.vertical {
+    font-size: clamp(0vw, 500%, 5vh);
 }
 
-h3 {
-    font-size: 3vw;
+h2:not(.vertical) {
+    font-size: clamp(0vw, 400%, 4vw);
 }
 
-h4 {
-    font-size: 3vw;
+h2.vertical {
+    font-size: clamp(0vw, 400%, 4vh);
 }
 
-h5 {
-    font-size: 2vw;
+h3:not(.vertical) {
+    font-size: clamp(0vw, 300%, 3vw);
 }
 
-p {
-    font-size: 1vw;
+h3.vertical {
+    font-size: clamp(0vw, 300%, 3vh);
+}
+
+h4:not(.vertical) {
+    font-size: clamp(0vw, 200%, 2vw);
+}
+
+h4.vertical {
+    font-size: clamp(0vw, 200%, 2vh);
+}
+
+h5:not(.vertical) {
+    font-size: clamp(0vw, 100%, 1vw);
+}
+
+h5.vertical {
+    font-size: clamp(0vw, 100%, 1vh);
+}
+
+p:not(.vertical) {
+    font-size: clamp(0vw, 50%, 0.5vw);
+}
+
+p.vertical {
+    font-size: clamp(0vw, 50%, 0.5vh);
 }
 
 label {
     color: #4EA3D9;
-    font-size: 2vw;
+    font-size: clamp(0vw, 200%, 2vw);
 }
 
 .m-1 {
-    margin: 1vw;
+    margin: 1%;
 }
 
 .ml-auto {
@@ -61,7 +85,7 @@ label {
 }
 
 .mr-1 {
-    margin-right: 1vw;
+    margin-right: 1%;
 }
 
 .mr-auto {
@@ -69,17 +93,21 @@ label {
 }
 
 .mb-3 {
-    margin-bottom: 3vw;
+    margin-bottom: 3%;
+}
+
+.mb-4 {
+    margin-bottom: 4%;
 }
 
 .my-1 {
-    margin-top: 1vw;
-    margin-bottom: 1vw;
+    margin-top: 1%;
+    margin-bottom: 1%;
 }
 
 .my-4 {
-    margin-top: 4vw;
-    margin-bottom: 4vw;
+    margin-top: 4%;
+    margin-bottom: 4%;
 }
 
 .mx-auto {
@@ -89,6 +117,10 @@ label {
 
 .width-50 {
     width: 50%;
+}
+
+.width-75 {
+    width: 75%;
 }
 
 .width-100 {
@@ -125,10 +157,10 @@ label {
 
 .btn {
     margin: 0 auto;
-    font-size: 2vw;
+    font-size: clamp(0vw, 400%, 4vw);
     width: fit-content;
-    height: 4vw;
-    padding: 0.5vw 1vw;
+    height: 100%;
+    padding: 0.5% 3%;
     border: none;
     border-radius: 0.5vw;
 }
@@ -145,9 +177,9 @@ input {
     margin: 0 auto;
     border: none;
     outline: none;
-    font-size: 1.5vw;
-    width: 15vw;
-    height: 2vw;
+    font-size: clamp(0vw, 200%, 2vw);
+    width: 50%;
+    height: 100%;
     color: #4EA3D9;
     caret-color: #4EA3D9;
     border-style: solid;
@@ -220,5 +252,5 @@ input::placeholder {
 }
 
 .card-image {
-    max-height: 30vw;
+    max-height: 30%;
 }
